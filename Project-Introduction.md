@@ -10,7 +10,7 @@ As the software product was on the production environment, using the project man
 
 Using [Test Case Lab](https://www.testcaselab.com/) as the main tool to develop Test Cases for the Acceptance Criteria present within the 6 User stories I've developed 12 Test Cases which were manually executed afterwards and a number of 3 defects were discovered as a result.
 
-After the bug triage the defects were logged on the [JIRA](https://www.atlassian.com/software/jira) project board and so the Test Completion Reports were ready to be done as part of the Test cycle closure.
+After the bug triage the defects were logged on the [JIRA](https://www.atlassian.com/software/jira) [project board](https://projectbaneasea.atlassian.net/jira/software/projects/PB/boards/1) and so the Test Completion Reports were ready to be done as part of the Test cycle closure.
 
 
 

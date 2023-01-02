@@ -5,5 +5,7 @@
 * [User Story 5](https://github.com/Costin-Ciprian/baneasaproject-QA/files/10332811/PB-6.pdf)
 * [User Story 6](https://github.com/Costin-Ciprian/baneasaproject-QA/files/10332812/PB-7.pdf)
 
-* the User Stories have been designed using JIRA Project managing tool
-* the Story Points Estimate has been provided using an online planning poker tool
+* **the User Stories have been designed using JIRA Project managing tool**
+* **the Story Points Estimate has been provided using an online planning poker tool**
+
+
